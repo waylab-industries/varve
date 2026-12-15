@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- **The repository moved to `kairos-industries/varve`.** `npm install -g github:pomess/varve` and old links still work, because GitHub redirects them.
+- **The repository moved to `waylab-industries/varve`.** It was at `pomess/varve`, then `kairos-industries/varve`; GitHub redirects both for now, but install from the new address.
 
 ### Fixed
 
